@@ -1,0 +1,107 @@
+# TOP 100 A to Z SHEET QUESTIONS
+
+
+1. Explain arrays and write code to reverse an array in-place.
+2. What is a linked list? Implement singly linked list insertion and deletion.
+3. Describe stack and queue; implement stack using two queues.
+4. Explain recursion and write factorial both iteratively and recursively.
+5. What is binary search? Implement binary search on a sorted array.
+6. Explain time and space complexity; give examples of O(1), O(n), O(n log n).
+7. Describe merge sort and implement it.
+8. What is quicksort? Explain average and worst-case complexity.
+9. Define hash table; explain collision handling (chaining and open addressing).
+10. What is a binary tree? Write inorder, preorder, postorder traversals.
+11. Explain binary search tree (BST) and implement insert and search.
+12. What is balanced tree? Describe AVL and Red-Black Trees (high level).
+13. Explain heap (min-heap/max-heap) and implement heapify.
+14. Describe graph representations (adjacency list vs matrix).
+15. Implement BFS and DFS on a graph and explain use-cases.
+16. What is Dijkstra's algorithm? Provide complexity and a sample implementation.
+17. Explain Bellman-Ford and when to use it over Dijkstra.
+18. Describe Topological Sort and where it is used.
+19. What is dynamic programming? Solve the Fibonacci problem with DP.
+20. Explain memoization vs tabulation with examples.
+21. Solve the Knapsack problem (0/1) using DP.
+22. Describe the sliding window technique and give examples.
+23. What is two-pointer technique? Solve pair-sum in sorted array.
+24. Explain greedy algorithms with a sample problem (activity selection).
+25. What are tries (prefix trees)? Implement insert and search.
+26. Describe bit manipulation basics; swap two numbers using XOR.
+27. Explain string matching algorithms: naive, KMP (high level).
+28. Implement reversing words in a sentence and trimming spaces.
+29. Describe regular expressions and common use-cases.
+30. What is concurrency vs parallelism? Give examples.
+31. Explain threads and processes; how to create a thread in your language.
+32. What are race conditions and how to prevent them (mutex, semaphore)?
+33. Describe deadlock and strategies to handle/avoid it.
+34. Explain producer-consumer problem and solution approaches.
+35. What are system calls? Give examples (open, read, write).
+36. Explain virtual memory, paging, and segmentation basics.
+37. Describe CPU scheduling algorithms (FCFS, SJF, Round Robin).
+38. Explain file systems and how inode works (high level).
+39. What is networking OSI vs TCP/IP model? Map layers.
+40. Explain TCP vs UDP and use-cases for each.
+41. What is DNS and how does domain name resolution work?
+42. Describe HTTPS and how SSL/TLS provides security.
+43. Explain RESTful APIs and differences from SOAP.
+44. What is GraphQL and when to prefer it over REST?
+45. Describe OAuth2 vs JWT for authentication and authorization.
+46. Explain CORS and how to configure it on a server.
+47. What is a database index and how does it improve queries?
+48. Explain normalization forms (1NF, 2NF, 3NF) with examples.
+49. What is ACID in databases? Explain each property.
+50. Describe CAP theorem and trade-offs in distributed systems.
+51. What are transactions and isolation levels in SQL?
+52. Explain sharding vs replication in databases.
+53. Write SQL to find duplicate rows in a table.
+54. What is NoSQL? Compare document, key-value, column, and graph DBs.
+55. Explain eventual consistency and strong consistency.
+56. Describe caching strategies (LRU, LFU) and cache invalidation.
+57. What is CDN and how does it speed up web content delivery?
+58. Explain load balancing and common algorithms (round-robin, least connections).
+59. Describe microservices architecture and benefits/drawbacks.
+60. What is monolithic architecture and when it may be acceptable?
+61. Explain containerization (Docker) and basic commands.
+62. What is Kubernetes and why use it? Describe pods and services.
+63. Explain CI/CD pipelines and typical steps in a pipeline.
+64. What is logging and monitoring? Mention tools (Prometheus, Grafana).
+65. Describe observability and the three pillars: logs, metrics, traces.
+66. What is OAuth (flow) for single-page apps? Explain implicit vs authorization code.
+67. Explain web sockets and real-time communication use-cases.
+68. What is event-driven architecture? Give an example with message brokers.
+69. Describe Kafka and use-cases for streaming data.
+70. What is backpressure and how to handle it in streaming systems?
+71. Explain rate limiting and throttling strategies.
+72. What are design patterns? Describe Singleton, Factory, and Observer.
+73. Explain SOLID principles with short examples.
+74. What is TDD (Test-Driven Development)? Give example flow.
+75. Describe unit tests vs integration tests vs end-to-end tests.
+76. How to write a simple unit test in your language (example code).
+77. What is memory leak and how to detect/fix it.
+78. Explain big-O complexities for common operations in arrays, linked lists, trees.
+79. Solve "Two Sum" and explain hash-based optimization.
+80. Solve "Longest Substring Without Repeating Characters" (approach).
+81. Solve "Median of Two Sorted Arrays" (conceptual approach).
+82. Implement LRU cache and explain operations' complexity.
+83. What is pagination and how to implement cursor-based vs offset-based pagination.
+84. Explain OAuth scopes and refresh tokens usage.
+85. How to secure web applications: input validation, sanitization, prepared statements.
+86. What is XSS, CSRF, and how to protect against them?
+87. Explain Cross-Origin Resource Sharing (CORS) attacks and mitigation.
+88. Describe progressive web apps (PWA) and basic features.
+89. What is responsive design? Mention mobile-first approach and breakpoints.
+90. Explain accessibility basics (ARIA roles, semantic HTML).
+91. How to optimize frontend performance (critical rendering path, lazy loading).
+92. Describe HTTP status codes categories and common codes (200, 301, 404, 500).
+93. Explain semantic versioning (MAJOR.MINOR.PATCH).
+94. What is feature flagging and how to implement safely.
+95. How to conduct a technical code review? Checklist items.
+96. Behavioral: Describe a challenging bug you fixed and how you approached it.
+97. Behavioral: Where do you see yourself in 5 years as a developer?
+98. Behavioral: Give an example of teamwork where you led a project.
+99. Interview prep: How do you prepare for system design interviews?
+100. Interview prep: Outline a 30-60-90 day plan for a new engineering role.
+
+---
+
+End of sheet. Good luck with your practice and interviews!
